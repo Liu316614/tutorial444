@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Profiles</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .card { border: 1px solid #ccc; padding: 1rem; margin-bottom: 1rem; border-radius: 5px; }
+    .card h3 { margin-top: 0; }
+  </style>
+</head>
+<body>
+  <h1>User Profiles (JSON)</h1>
+  <div id="userList"></div>
+
+  <script>
+    fetch('userProfiles.json')
+      .then(res => {
+        if (!res.ok) throw new Error('Network response was not ok');
+        return res.json();
+      })
+      .then(users => {
+        const container = document.getElementById('userList');
+        users.forEach(u => {
+          const div = document.createElement('div');
+          div.className = 'card';
+          div.innerHTML = `
+            <h3>${u.firstName} ${u.lastName}</h3>
+            <p>Email: ${u.email}<br>
+            Birth: ${u.dateOfBirth}<br>
+            Address: ${u.address.street}, ${u.address.city}, ${u.address.state} ${u.address.zipCode}<br>
+            Theme: ${u.preferences.theme} | Language: ${u.preferences.language}<br>
+            Newsletter: ${u.preferences.subscription ? '✔ Subscribed' : '✖ Not subscribed'}
+            </p>
+          `;
+          container.appendChild(div);
+        });
+      })
+      .catch(err => console.error('Fetch error:', err));
+  </script>
+</body>
+</html>

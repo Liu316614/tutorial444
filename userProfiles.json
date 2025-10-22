@@ -1,0 +1,56 @@
+[
+  {
+    "firstName": "Alice",
+    "lastName": "King",
+    "email": "alice@example.com",
+    "dateOfBirth": "1995-04-12",
+    "address": {
+      "street": "10 Main St",
+      "city": "Auckland",
+      "state": "NZ",
+      "zipCode": "1010"
+    },
+    "preferences": {
+      "theme": "dark",
+      "language": "en",
+      "notifications": true,
+      "subscription": true
+    }
+  },
+  {
+    "firstName": "Bob",
+    "lastName": "Lee",
+    "email": "bob@example.com",
+    "dateOfBirth": "1992-11-03",
+    "address": {
+      "street": "20 Queen St",
+      "city": "Wellington",
+      "state": "NZ",
+      "zipCode": "6011"
+    },
+    "preferences": {
+      "theme": "light",
+      "language": "zh",
+      "notifications": false,
+      "subscription": false
+    }
+  },
+  {
+    "firstName": "Carol",
+    "lastName": "Smith",
+    "email": "carol@example.com",
+    "dateOfBirth": "1988-07-25",
+    "address": {
+      "street": "30 Beach Rd",
+      "city": "Christchurch",
+      "state": "NZ",
+      "zipCode": "8011"
+    },
+    "preferences": {
+      "theme": "auto",
+      "language": "fr",
+      "notifications": true,
+      "subscription": true
+    }
+  }
+]
